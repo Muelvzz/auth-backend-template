@@ -1,0 +1,15 @@
+[project]
+name = "practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi[standard]>=0.128.0",
+    "psycopg2>=2.9.11",
+    "pwdlib[argon2]>=0.3.0",
+    "pyjwt>=2.10.1",
+    "sqlalchemy>=2.0.45",
+    "uvicorn>=0.40.0",
+]
